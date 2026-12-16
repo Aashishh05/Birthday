@@ -97,7 +97,7 @@ function Nav() {
     <nav className="sticky top-0 z-40 bg-[#F6E9D3]/95 border-b border-[rgba(90,60,30,0.1)]">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 py-3 flex items-center justify-between gap-4">
         <a href="#top" className="font-display text-[1.5rem] sm:text-[1.7rem] text-ink leading-none">
-          For <span className="text-pink">{GIRLFRIEND_NAME}</span> <span aria-hidden="true">♡</span>
+          For <span className="text-pink">my love</span> <span aria-hidden="true">♡</span>
         </a>
         <div className="hidden md:flex items-center gap-6 font-hand text-[1.2rem] text-ink/70">
           {links.map((l) => (
